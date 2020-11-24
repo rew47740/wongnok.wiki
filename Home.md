@@ -14,7 +14,7 @@ Wongnok
 
                  User stories - As a customer, I want to booking Wongnok  Resident. So that I can choose date and room’s type and book them
 
-                                As a owner, I want to sell Wongnok Resident room. So that I can manage room that customer booked
+                                As a owner, I want to lease Wongnok Resident room. So that I can manage room that customer booked
 
                  Burndown charts -  https://github.com/rew47740/wongnok/issues/3#issue-749234408
 
