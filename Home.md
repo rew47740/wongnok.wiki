@@ -2,7 +2,7 @@ Wongnok
 
          Product
                  Persona - Name:  Pinpong Manzano
-                                  ![image](https://pkimgcdn.peekyou.com/d497b5ff779f70cbb184c420fdfc06bb.jpeg)
+                                  https://github.com/rew47740/wongnok/issues/1#issue-749222605
                            Age:   20
                            ความต้องการ: นายปิ่นพงศ์ต้องการมาพักผ่อนกับครอบครัวในวันหยุดสิ้นปีโดยมีลูกและภรรยา
                            
@@ -14,4 +14,8 @@ Wongnok
 
                                 As a owner, I want to sell Wongnok Resident room. So that I can manage room that customer booked
 
-                 Burndown charts -           
+                 Burndown charts -       
+
+
+https://github.com/rew47740/wongnok/issues/1#issue-749222605
+    
