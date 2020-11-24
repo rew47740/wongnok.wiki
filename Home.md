@@ -6,10 +6,12 @@ Wongnok
                            Age:   20
                            ความต้องการ: นายปิ่นพงศ์ต้องการมาพักผ่อนกับครอบครัวในวันหยุดสิ้นปีโดยมีลูกและภรรยา
                            
-                 UI flows -
+                 UI flows -  https://github.com/rew47740/wongnok/issues/2#issue-749231471
                 
                  Unit testing -
+
          Process
+
                  User stories - As a customer, I want to booking Wongnok  Resident. So that I can choose date and room’s type and book them
 
                                 As a owner, I want to sell Wongnok Resident room. So that I can manage room that customer booked
@@ -18,4 +20,5 @@ Wongnok
 
 
 https://github.com/rew47740/wongnok/issues/1#issue-749222605
+https://github.com/rew47740/wongnok/issues/2#issue-749231471
     
