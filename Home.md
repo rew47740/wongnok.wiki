@@ -1,12 +1,16 @@
-Wongnok
+**Wongnok**
 
          Product
+
                  Persona - Name:  Pinpong Manzano
-                                  https://github.com/rew47740/wongnok/issues/1#issue-749222605
+                           Image: ![](https://github.com/rew47740/wongnok/issues/1#issue-749222605)
                            Age:   20
-                           ความต้องการ: นายปิ่นพงศ์ต้องการมาพักผ่อนกับครอบครัวในวันหยุดสิ้นปีโดยมีลูกและภรรยา
+                           Address: Myanmar
+                           Income: 15,000 THB
+                           Goals: นายปิ่นพงศ์ต้องการมาพักผ่อนกับครอบครัวในวันหยุดสิ้นปีโดยมีลูกและภรรยา
+                           Pain points: ไม่มีเงิน
                            
-                 UI flows -  https://github.com/rew47740/wongnok/issues/2#issue-749231471
+                 UI flows -  ![](https://github.com/rew47740/wongnok/issues/2#issue-749231471)
                 
                  Unit testing -
 
@@ -16,7 +20,7 @@ Wongnok
 
                                 As a owner, I want to lease Wongnok Resident room. So that I can manage room that customer booked
 
-                 Burndown charts -  https://github.com/rew47740/wongnok/issues/3#issue-749234408
+                 Burndown charts -  ![](https://github.com/rew47740/wongnok/issues/3#issue-749234408)
 
 
 https://github.com/rew47740/wongnok/issues/1#issue-749222605
