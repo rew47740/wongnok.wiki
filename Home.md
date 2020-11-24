@@ -16,9 +16,12 @@ Wongnok
 
                                 As a owner, I want to sell Wongnok Resident room. So that I can manage room that customer booked
 
-                 Burndown charts -       
+                 Burndown charts -  https://github.com/rew47740/wongnok/issues/3#issue-749234408
 
 
 https://github.com/rew47740/wongnok/issues/1#issue-749222605
+
 https://github.com/rew47740/wongnok/issues/2#issue-749231471
+
+https://github.com/rew47740/wongnok/issues/3#issue-749234408
     
